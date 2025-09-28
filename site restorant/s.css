@@ -1,0 +1,59 @@
+body{
+    margin: 35px;
+    border: green groove;
+    background: url("cuillere-caviar-noir-rouge-fond-bois-vue-dessus-espace-libre-pour-texte_187166-38670.jpg") no-repeat;
+    background-size: cover;
+    float: right;
+}
+.form-container{
+    background: whitesmoke;
+    display: inline;
+    padding: 40px;
+    box-shadow: 0 0 30 rgb(0, 0, 0, 0.4);
+    justify-content: center;
+    align-items: center;
+}
+h2{
+    text-align: center;
+    color: greenyellow;
+    margin-bottom: 35px;
+    font-size: 28px;
+    font-family: 'winter_soltice-2';
+}
+input, select, textarea {
+width: 40%;
+border: 1 solid;
+font-size: 15px;
+box-sizing: border-box;
+margin-top: 6px;
+
+}
+textarea {
+    resize: vertical;
+}
+.checkbox-group{
+    margin-top: 10px;
+    border: greenyellow 1px;
+}
+.checkbox-group label{
+    display: inline-block;
+    width: 40%;
+    margin-right: 15px;
+    border: greenyellow 1px;
+}
+button{
+background: gold no-repeat;
+background-size: cover;
+color: black;
+width: 15%;
+transition: background 0.3s;
+cursor: pointer;
+}
+button:hover{
+    background: url("arc.jpeg") no-repeat;
+    background-size: cover;
+
+}
+label{
+    color: bisque;
+}
